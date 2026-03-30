@@ -1,0 +1,5 @@
+{
+  "name": "Exam Portal",
+  "description": "A full-stack exam portal with SQLite database, user login, exam taking, and result submission.",
+  "requestFramePermissions": []
+}
